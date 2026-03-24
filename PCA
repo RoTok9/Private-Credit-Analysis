@@ -1,0 +1,3 @@
+cd "C:/Users/tokar/OneDrive/Desktop/Private Credit Project/Private Credit Site/private-credit-site"
+git remote add origin https://github.com/RoTok9/private-credit-index.git
+git push -u origin master
